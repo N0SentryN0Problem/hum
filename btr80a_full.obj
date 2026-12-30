@@ -1,7 +1,4 @@
-# Blender 5.3.1
-# www.blender.org
-mtllib btr80a_full.mtl
-o btr80a_full.001
+# BTR-80A, assembled, Y up, front +Z
 v 142.559998 15.253000 -54.972000
 v 142.559998 31.643999 -54.972000
 v 142.559998 23.802000 -54.972000
